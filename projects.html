@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects Section Page</title>
+    <style>
+        body {
+  background-color: #0b1120;
+  color: #f8fafc;
+  line-height: 1.6;
+}
+        .projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+a,
+a:visited,
+a:hover,
+a:active {
+  text-decoration: none;
+  color: inherit;
+}
+.project-card {
+  background-color: #1e293b;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.project-card h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.project-card p {
+  color: #cbd5e1;
+  margin-bottom: 20px;
+}
+.tech-tag {
+  display: inline-block;
+  background-color: #0f172a;
+  color: #38bdf8;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+  width: fit-content;
+}
+    </style>
+</head>
+<body>
+  <section id="projects" class="projects">
+   <center> <h2 class="section-title">My Projects</h2></center>
+   <br>
+    <a href="https://saylani-hcm-l-ite-hackathon-6v5l.vercel.app/">
+        <div class="projects-container">
+      <div class="project-card">
+        <h3>HCM Lite</h3>
+        <p>An AI-assisted Human Capital Management web system built with React, Tailwind CSS, Node.js, and Express.js.</p>
+        <span class="tech-tag">MERN Stack</span>
+      </div>
+     <a href="https://aashirm048-sudo.github.io/Hackaton/">
+         <div class="project-card">
+        <h3>MaintainIQ</h3>
+        <p>A responsive asset maintenance platform designed with clean layouts and interactive features.</p>
+        <span class="tech-tag">HTML • CSS • JS</span>
+      </div>
+     </a>
+      <a href="https://aashirm048-sudo.github.io/Netflix-website/">
+        <div class="project-card">
+        <h3>NetFlix Website Using HTML,CSS</h3>
+        <p>A responsive NetFlix Website website created to showcase my web development projects and technical skills.</p>
+        <span class="tech-tag">Frontend</span>
+      </div>
+      </a>
+    </div>
+    </a>
+  </section>
+</body>
+</html>
